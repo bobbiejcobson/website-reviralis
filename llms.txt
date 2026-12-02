@@ -1,0 +1,30 @@
+# Reviralis Product Overview
+
+> Independent overview of Reviralis Complete, a whole-body wellness dietary supplement; affiliate-funded, not the official website and not the seller. Facts checked 2 December 2026.
+
+## Key facts
+- Serving: one capsule daily with water; 60 capsules per bottle per the bottle image.
+- No allergen statement or Supplement Facts label is published.
+- Sold only through the brand's website, per the brand.
+- Refunds within 60 days of delivery; shipping fees deducted; buyer pays return postage.
+- A clinical trial of the finished product was not found.
+- The sales page says 41 ingredients but lists 36 entries.
+- Label lines (per serving): Bacopa monnieri, N-acetyl L-tyrosine, phosphatidylserine, vitamin B5, magnesium, choline, DHA (omega-3); Cinnamon bark extract, vitamin B6, niacin (B3), riboflavin (B2), thiamine (B1), folate, biotin, vitamin E, copper, manganese, calcium, potassium; Licorice root extract (glycyrrhizin), olive leaf powder (oleuropein), green tea leaf extract (EGCG), grape seed extract, grapefruit seed extract, vitamin C, vitamin D, vitamin A, zinc, selenium; Chromium, DMAE bitartrate, inositol, glutamic acid, iron, molybdenum, boron, vanadyl sulfate, bilberry fruit extract
+- Prices per order page: 2 Bottle Package $79/bottle, total $158 (Small shipping fee), 6 Bottle Package $49/bottle, total $294 (Free US shipping and 3 ebooks), 3 Bottle Package $69/bottle, total $207 (Free US shipping, 3 ebooks)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://website-reviralis.vercel.app/): overview and product information
+- [Benefits](https://website-reviralis.vercel.app/#benefits)
+- [How It Works](https://website-reviralis.vercel.app/#how-it-works)
+- [Ingredients](https://website-reviralis.vercel.app/#ingredients)
+- [Pricing](https://website-reviralis.vercel.app/#pricing)
+- [FAQ](https://website-reviralis.vercel.app/#faqs)
+- [Sources](https://website-reviralis.vercel.app/#sources): educational resources
+- [Privacy Policy](https://website-reviralis.vercel.app/privacy-policy/)
+- [Terms of Use](https://website-reviralis.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://website-reviralis.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://website-reviralis.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://website-reviralis.vercel.app/shipping-policy/)
+- [Refund Policy](https://website-reviralis.vercel.app/refund-policy/)
